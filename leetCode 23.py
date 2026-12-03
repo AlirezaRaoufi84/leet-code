@@ -1,10 +1,9 @@
 # 23. Merge k Sorted Lists
 
 import heapq
-from typing import List, Optional
 
 
-def merge_k_lists(lists: List[Optional[ListNode]]) -> Optional[ListNode]:
+def merge_k_lists(lists: list[ListNode | None]) -> ListNode | None:
     heap = []
     # Use index to break ties (ListNode isn't comparable)
     for i, node in enumerate(lists):
